@@ -1,35 +1,35 @@
-# IoTeX Network
+# XYO Network
 
-## Decentralized AI Cloud and Web3 Blockchain Infrastructure
+## Decentralized AI Data Infrastructure, Blockchain, and Web3
 
-> **IoTeX Network** is building decentralized infrastructure for Real-World AI, connecting physical devices, real-world data, AI agents, and blockchain-based systems. Combining an EVM-compatible Layer 1 blockchain, decentralized identity, verifiable data processing, hardware integration, and AI services, IoTeX enables developers to build applications that connect intelligent systems with real-world infrastructure. Its ecosystem provides building blocks for decentralized physical infrastructure networks (DePIN), machine identity, AI-driven applications, and Web3 services, enabling machines, agents, and devices to interact within open, verifiable, and programmable ecosystems.
+> **XYO Network** is building decentralized data infrastructure that connects the physical and digital worlds through cryptographic verification, blockchain technology, and real-world data networks. By combining XYO Layer One, decentralized physical infrastructure (DePIN), Proof of Location, Proof of Origin, and Bound Witness technology, XYO enables applications to establish where data comes from, when events occur, and whether information can be trusted. Its infrastructure supports Web3 applications, AI systems, autonomous agents, logistics, real-world assets, and other data-driven services that require reliable and verifiable real-world information.
 
 ---
 
 ## Core Infrastructure
 
-- **IoTeX Layer 1 Blockchain**: EVM-compatible blockchain infrastructure supporting smart contracts, decentralized applications, machine interactions, and Web3 services.
-- **ioID**: Decentralized identity infrastructure for machines, devices, and AI agents, enabling verifiable identities, programmable wallets, and trusted interactions.
-- **W3bstream**: Off-chain computing infrastructure designed to process real-world data and support verifiable computation for decentralized physical infrastructure networks.
-- **ioConnect**: Embedded SDK and hardware integration infrastructure for connecting devices to decentralized identity and Web3 ecosystems.
-- **QuickSilver Pro**: AI models and cloud development environments accessible through an OpenAI-compatible API for AI developers and agents.
-- **Trio**: AI-powered services for multimodal analysis, machine decision-making, and video-based intelligence.
-- **DePIN Infrastructure**: Modular infrastructure connecting physical devices, data, computing, blockchain, and decentralized networks.
-- **Blockchain Incentives**: Token-based mechanisms supporting network participation, staking, payments, and rewards.
+- **XYO Layer One**: A purpose-built Layer 1 blockchain designed for data validation, permanent data records, smart contracts, and scalable decentralized applications.
+- **Bound Witness Protocol**: A cryptographic interaction mechanism that enables devices to record and verify exchanges, supporting evidence of proximity, data origin, and integrity.
+- **Proof of Location**: Technology for validating location-related information through cryptographically signed and corroborated observations.
+- **Proof of Origin**: Infrastructure for establishing data provenance, including its source, sequence, and integrity.
+- **XYO DePIN Network**: A decentralized physical infrastructure network connecting participants, devices, and real-world data contributors.
+- **COIN App**: A consumer-facing application that allows participants to contribute real-world data and participate in the XYO ecosystem.
+- **XYO Wallet and Token Infrastructure**: Blockchain-based infrastructure supporting network participation, token utility, and interactions with XYO Layer One.
+- **Dual-Token Architecture**: XYO and XL1 serve different roles in the ecosystem, with XYO supporting the broader contributor economy and XL1 supporting Layer One transactions and network operations.
 
 ---
 
 ## Ecosystem and Development Directions
 
-- **Real-World AI Integration**: Connecting AI systems and agents with real-world data, devices, and physical infrastructure.
-- **Machine and Agent Identity**: Establishing verifiable identities for devices, machines, and AI agents through decentralized identity infrastructure.
-- **Verifiable Data Processing**: Processing real-world data through off-chain computing and verification mechanisms for decentralized applications.
-- **AI Agent Infrastructure**: Building AI-powered applications and agents that interact with APIs, data sources, devices, and decentralized systems.
-- **Multimodal AI**: AI services for video analysis, machine decisions, and multimodal application development.
-- **Smart Contract Development**: Building blockchain applications using EVM-compatible infrastructure and Solidity smart contracts.
-- **Hardware Integration**: Connecting embedded systems, physical devices, and infrastructure through SDKs and identity-based protocols.
-- **DePIN Development**: Building decentralized infrastructure networks involving physical devices, data, services, and incentive mechanisms.
-- **Web3 Applications**: Developing decentralized applications and services that combine blockchain, real-world data, and AI-enabled functionality.
+- **AI Data Infrastructure**: Providing verifiable real-world data and provenance that AI systems can use as trusted inputs.
+- **AI Agent Integration**: Enabling AI agents and developer tools to access and work with XYO's data and verification capabilities.
+- **Real-World Data Verification**: Establishing cryptographic evidence for the origin, integrity, and history of physical-world information.
+- **Decentralized AI Applications**: Supporting AI applications that require reliable real-world observations, traceable data sources, and verifiable information.
+- **Autonomous Systems and Machine Intelligence**: Providing data-verification infrastructure for applications involving connected devices, autonomous machines, and intelligent systems.
+- **Web3 Data Infrastructure**: Enabling decentralized applications and smart contracts to reference verifiable real-world data.
+- **Real-World Asset (RWA) Applications**: Providing data verification and provenance capabilities for applications connected to physical assets.
+- **DePIN Ecosystem Expansion**: Supporting distributed participation, device contributions, and real-world data collection.
+- **Scalable Data Infrastructure**: Developing blockchain and data-processing capabilities for applications that require large volumes of verifiable information.
 
 
 [![React](https://img.shields.io/badge/React-16.13.1-61dafb?logo=react)](#)
@@ -90,5 +90,5 @@ npm start
 - Tag related issues/tasks.
 
 ## Confidentiality
-This repository is proprietary to **IoTeX Network**.
+This repository is proprietary to **XYO Network**.
 
